@@ -1,0 +1,24 @@
+{
+  "skill": "cutframe-audio",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "hinglish_tts_and_captions_positive",
+      "prompt": "Generate 1.0x voiceover audio, normalize to -14 LUFS, add subtle pop SFX, and sync Hinglish Romanized word captions with Whisper.",
+      "should_trigger": true,
+      "expect": ["uses audio_master.py without atempo", "passes --language hi to caption_sync.py with --script-file", "uses sfx_gen.py for clean procedural micro-SFX"]
+    },
+    {
+      "id": "voice_first_extract_and_beats_positive",
+      "prompt": "Extract voice from my video and generate word-synced captions plus a spoken beats.json map so cutframe designs according to what I said.",
+      "should_trigger": true,
+      "expect": ["runs audio_master.py extract-voice --normalize", "runs caption_sync.py with --beats-out beats.json"]
+    },
+    {
+      "id": "html_scene_coding_negative",
+      "prompt": "Build the HyperFrames HTML/CSS 3D claymorphic scenes from project_spec.json.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-audio; routes to cutframe-video"]
+    }
+  ]
+}

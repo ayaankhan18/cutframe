@@ -1,0 +1,12 @@
+# Reference: Perspective-Alignment & Engine Selection Guide (`cutframe-planner`)
+
+## When to Recommend `engine: "code"` vs `engine: "ai"`
+- **Recommend `code` (`cutframe-code` — HyperFrames HTML/CSS/SVG/GSAP)** when the video requires 100% razor-sharp text, UI/app mockups, data charts, 3D claymorphic cards, dot-grid diagrams, or word-synced kinetic captions (`clay-3d-reel`, `editorial-data-explainer`, `notebook-doodle-sketch`, `saas-product-ui-motion`, `dark-mode-dev-motion`, `swiss-brutalist`, `hud-sci-fi-ui`).
+- **Recommend `ai` (`cutframe-ai` — Google Flow / AI Platforms)** when the video requires photoreal humans, cinematic live-action camera work, handheld UGC, retro cartoon characters, or painterly/mixed-media storytelling (`cinematic-live-action`, `ugc-handheld-social`, `documentary-parallax`, `rubber-hose`, `mixed-media-collage`, `agency-neon-edit`).
+- **Dual-Compatible Styles (`supports: both` + `recommended`):** Every style in `library/video-design-styles/` declares both `Supports: code | ai | both` and `Recommended: code | ai`. Default to the style's `Recommended` engine (e.g., `code` for `editorial-data-explainer`, `notebook-doodle-sketch`, `saas-product-ui-motion`, `dark-mode-dev-motion`, `clean-light-explainer`, `swiss-brutalist`, `hud-sci-fi-ui`; `ai` for `flat-vector-explainer`), while allowing the user to override on `both` styles. Keep `vox-editorial` (paper-collage AI animation) and `productivity-doodle` (talking-head doodle) strictly separate as `ai`-only styles.
+- **Check Style Training Readiness (`TRAINING-DASHBOARD.md`):** Always check `library/video-design-styles/TRAINING-DASHBOARD.md` (or run `python -B .agents/skills/style-trainer/engine/style_store.py dashboard`) before locking a style. If the user selects an **`Untrained`** style (`score < 50`, no contact sheets yet), explicitly warn them before proceeding and offer 3 choices: *(1) train it first via `style-trainer`, (2) switch to a **Trained (`95–100/100`)** style, or (3) proceed knowing it uses starter tokens only*.
+
+## Hidden Expectations to Surface Early
+- For `ai` (`google-flow`), always confirm **Agent Mode (recommended)** vs **Manual Mode**, and whether Flow generates speech natively (`voice_lock: true`, which skips external `cutframe-audio` TTS).
+- Confirm whether the user has an exact verbatim script (never condense) or wants `cutframe-script` to write one using BITEP or another framework from `library/script-frameworks/`.
+- Confirm closing brand logo requirements and omit unrequested "next video" teasers by default.

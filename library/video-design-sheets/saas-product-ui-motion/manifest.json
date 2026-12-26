@@ -1,0 +1,21 @@
+{
+  "style": "saas-product-ui-motion",
+  "sheets": [
+    {
+      "file": "sheet_01.jpg",
+      "kind": "synthetic-blueprint",
+      "sha256": "b43871a1e11bb9c1be626eb6dccd31ed90657bd972c90959832391195f65b7ea",
+      "label": "Original Cutframe 6-panel SaaS Product UI Motion design sheet",
+      "note": "Original cutframe synthetic visual blueprint.",
+      "added_utc": "2026-12-26T12:03:24Z"
+    },
+    {
+      "file": "sheet_02.jpg",
+      "kind": "real-video-study",
+      "sha256": "8f0c6c640d88b42b4ff628e0414d874588f87409a70666a5f6c60fa13f09134a",
+      "label": "Real uncropped 6-frame YouTube SaaS product UI launch study sheet",
+      "note": "Study reference only \u2014 never copy third-party logos, handles, or artwork.",
+      "added_utc": "2026-12-26T12:03:24Z"
+    }
+  ]
+}

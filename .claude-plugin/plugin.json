@@ -1,0 +1,19 @@
+{
+  "name": "cutframe",
+  "version": "1.0.0",
+  "description": "Unified dual-engine video studio (7 Tier A + 3 Tier B skills) — shared video design styles, dual sheets, and script frameworks powering both deterministic HyperFrames HTML/CSS/GSAP code videos and generative AI video platforms (Google Flow + extensible), with 4-layer forensic auditing and polish.",
+  "author": {
+    "name": "Ayan Khan"
+  },
+  "homepage": "https://github.com/ayaankhan18/cutframe",
+  "repository": "https://github.com/ayaankhan18/cutframe",
+  "license": "MIT",
+  "keywords": [
+    "cutframe",
+    "hyperframes",
+    "ffmpeg",
+    "whisper",
+    "google-flow",
+    "agent-skill"
+  ]
+}

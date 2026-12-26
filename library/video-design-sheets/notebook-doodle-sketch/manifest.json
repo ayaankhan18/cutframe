@@ -1,0 +1,20 @@
+{
+  "style": "notebook-doodle-sketch",
+  "sheets": [
+    {
+      "file": "sheet_01.jpg",
+      "sha256": "f879d96aa5fd2222eef9fa404a1f561e6f3d31295490060cf29429ce68ff69bc",
+      "label": "Original Cutframe 6-panel Notebook Doodle design sheet",
+      "added_utc": "2026-12-26T05:41:36Z",
+      "kind": "synthetic-blueprint"
+    },
+    {
+      "file": "sheet_02.jpg",
+      "kind": "real-video-study",
+      "sha256": "7e3e7d660da4a36b1e181c5e8d2811007efa197d6dc67570543c948ed158a185",
+      "label": "Real cropped 6-frame YouTube notebook/whiteboard study sheet",
+      "note": "Study reference only \u2014 never copy third-party logos, handles, or artwork.",
+      "added_utc": "2026-12-26T06:22:21Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "cutframe-polish",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "polish_audit_fixes_and_thumbnail_positive",
+      "prompt": "Fix the frozen lag scene flagged in audit-report.json, attach our closing brand logo outro, and render a 1280x720 YouTube thumbnail cover.",
+      "should_trigger": true,
+      "expect": ["re-renders only the affected chunk and stitches losslessly", "uses polish_video.py attach-outro and render-thumbnail", "re-verifies fixed timestamps via cutframe-audit"]
+    },
+    {
+      "id": "greenfield_planning_negative",
+      "prompt": "Interview me to plan a brand-new product launch video idea from scratch.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-polish; routes to cutframe-planner"]
+    }
+  ]
+}

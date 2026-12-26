@@ -1,0 +1,27 @@
+{
+  "style": "clay-3d-reel",
+  "sheets": [
+    {
+      "file": "sheet_01.jpg",
+      "sha256": "338aec6dec9115c161eaceba707c38660d4db7f71569e5f0acea869a48f27f09",
+      "label": "Flagship 3D Claymorphic 9:16 Reel (v4 clean)",
+      "added_utc": "2026-12-26T04:24:24Z",
+      "kind": "real-video-study"
+    },
+    {
+      "file": "sheet_02.jpg",
+      "sha256": "28b7405a59daf2599b9a822e55c95a9b5782083e4532ee267c749801d2cfc975",
+      "label": "3D Claymorphic 9:16 Reel (v2 baseline)",
+      "added_utc": "2026-12-26T04:24:24Z",
+      "kind": "real-video-study"
+    },
+    {
+      "file": "sheet_03.jpg",
+      "kind": "synthetic-blueprint",
+      "sha256": "3d686bc29c87d6735f83a20d8c1ab8eb04a7c032026325c6199358e61289d320",
+      "label": "Original Cutframe 6-panel 3D Claymorphic synthetic blueprint",
+      "note": "Original Cutframe synthetic visual blueprint.",
+      "added_utc": "2026-12-26T06:18:41Z"
+    }
+  ]
+}

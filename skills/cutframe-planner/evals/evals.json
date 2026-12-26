@@ -1,0 +1,18 @@
+{
+  "skill": "cutframe-planner",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "vague_video_idea_alignment",
+      "prompt": "I want to make a cool video about my new AI coding tool, help me plan it so we are on the same page first.",
+      "should_trigger": true,
+      "expect": ["asks 2-3 focused alignment questions with recommended options first", "produces 00-video-plan.md and video-brief.json", "waits for user approval before scripting"]
+    },
+    {
+      "id": "direct_audio_negative",
+      "prompt": "Normalize voice_raw.mp3 to -14 LUFS and mix background music at 14%.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-planner; routes to cutframe-audio"]
+    }
+  ]
+}

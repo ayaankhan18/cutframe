@@ -1,0 +1,18 @@
+{
+  "platform": "google-flow",
+  "frame_seconds_typical": [3, 4],
+  "max_frames_per_clip": 2,
+  "max_clip_seconds": null,
+  "max_clip_seconds_note": "Unverified. Ask the user or verify before merging frames. If unknown, do not merge.",
+  "grid_sizes": [3, 6, 9, 12, 15],
+  "grid_layouts": {
+    "3": "3x1",
+    "6": "3x2",
+    "9": "3x3",
+    "12": "4x3",
+    "15": "5x3"
+  },
+  "clip_plan_approval_required": true,
+  "voice_lock": true,
+  "narration_words_per_second": 2.5
+}

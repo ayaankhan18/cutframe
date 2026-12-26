@@ -1,0 +1,18 @@
+{
+  "skill": "self-heal",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "invariant_check_positive",
+      "prompt": "Verify Cutframe Two-Tier boundaries, Python AST integrity, and LICENSE parity across all skills.",
+      "should_trigger": true,
+      "expect": ["runs scripts/self_heal.py", "verifies zero Tier A/Tier B cross-copying"]
+    },
+    {
+      "id": "mp4_audit_negative",
+      "prompt": "Check this rendered MP4 video for lag frames and audio clipping.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger self-heal; routes to cutframe-audit"]
+    }
+  ]
+}

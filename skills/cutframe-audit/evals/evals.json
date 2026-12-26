@@ -1,0 +1,18 @@
+{
+  "skill": "cutframe-audit",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "forensic_lag_and_frame_audit_positive",
+      "prompt": "Audit this rendered final.mp4 for frozen lag frames, blank transition flashes, audio clipping, and Art-Director visual quality.",
+      "should_trigger": true,
+      "expect": ["runs video_forensics.py to detect lag/frozen spans, blank flashes, and LUFS/clipping", "generates and inspects both Pass 1 and Pass 2 contact sheets via frame_qa.py", "outputs audit-report.json with exact timestamps"]
+    },
+    {
+      "id": "script_writing_negative",
+      "prompt": "Write a fresh 60-second YouTube Short script about Python automation.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-audit; routes to cutframe-script"]
+    }
+  ]
+}

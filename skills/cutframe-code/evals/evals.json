@@ -1,0 +1,24 @@
+{
+  "skill": "cutframe-code",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "clay_3d_hyperframes_render_positive",
+      "prompt": "Build project_spec.json and render a 1080x1920 3D claymorphic SaaS launch Reel in HyperFrames HTML/CSS/GSAP using clay-3d-reel.",
+      "should_trigger": true,
+      "expect": ["runs env_doctor.py --ensure and render_stitch.py validate-spec", "inspects library/video-design-sheets/clay-3d-reel/ and copies gold-standard GSAP snippet", "hands rendered MP4 to cutframe-audit --engine code"]
+    },
+    {
+      "id": "editorial_16_9_code_render_positive",
+      "prompt": "Render a 16:9 YouTube data explainer video in HyperFrames using editorial-data-explainer with progressive SVG charts and chunked lossless stitching.",
+      "should_trigger": true,
+      "expect": ["loads library/video-design-styles/editorial-data-explainer.md", "plans ~90s chunks via render_stitch.py for videos over 2 minutes"]
+    },
+    {
+      "id": "google_flow_ai_video_negative",
+      "prompt": "Generate Google Flow Agent Mode clip cards and 9-panel keyframe grid prompts for a cinematic brand film.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-code; routes to cutframe-ai"]
+    }
+  ]
+}

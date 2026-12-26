@@ -1,0 +1,20 @@
+{
+  "style": "editorial-data-explainer",
+  "sheets": [
+    {
+      "file": "sheet_01.jpg",
+      "sha256": "a61e8c447d0dd51c29dc57ffe04a566daa2f696f9a8450f69c993e58f4a2652f",
+      "label": "Original Cutframe 6-panel Editorial Data design sheet",
+      "added_utc": "2026-12-26T05:41:00Z",
+      "kind": "synthetic-blueprint"
+    },
+    {
+      "file": "sheet_02.jpg",
+      "kind": "real-video-study",
+      "sha256": "c19f17fcd32199c7cf70a624b71e7cba58235645eeabdd48f5af7a361fc4a06a",
+      "label": "Real cropped 6-frame YouTube editorial/data study sheet",
+      "note": "Study reference only \u2014 never copy third-party logos, handles, or artwork.",
+      "added_utc": "2026-12-26T06:22:20Z"
+    }
+  ]
+}

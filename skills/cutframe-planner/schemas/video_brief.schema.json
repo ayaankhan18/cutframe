@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ayaankhan18/cutframe/schemas/video_brief.schema.json",
+  "title": "Cutframe Unified Creative Video Brief (video-brief.json)",
+  "type": "object",
+  "required": ["project_id", "engine", "platform", "goal", "audience", "language", "format", "style", "target_duration_s", "approved"],
+  "properties": {
+    "project_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "engine": { "type": "string", "enum": ["code", "ai"] },
+    "platform": { "type": "string", "minLength": 2 },
+    "platform_mode": { "type": "string", "enum": ["agent", "manual", "single-pass", "chunked"] },
+    "voice_lock": { "type": "boolean", "default": false },
+    "goal": { "type": "string", "minLength": 5 },
+    "audience": { "type": "string", "minLength": 3 },
+    "hook_angle": { "type": "string" },
+    "cta": { "type": "string" },
+    "language": { "type": "string", "default": "en" },
+    "caption_script": { "type": "string", "enum": ["english", "hinglish-roman", "devanagari", "native"] },
+    "format": { "type": "string", "enum": ["9:16", "16:9", "1:1"] },
+    "style": { "type": "string", "minLength": 1 },
+    "script_framework": { "type": "string", "default": "bitep" },
+    "target_duration_s": { "type": "integer", "minimum": 10 },
+    "audio_source": { "type": "string", "enum": ["edge-tts", "byo", "api-tts", "platform-native"] },
+    "voice_source_media": { "type": "string" },
+    "richness_level": { "type": "string", "enum": ["standard", "rich", "editorial"], "default": "standard" },
+    "anti_generic_priority": { "type": "boolean", "default": false },
+    "include_sfx": { "type": "boolean", "default": true },
+    "brand_logo_path": { "type": "string" },
+    "brand_palette_override": { "type": "object" },
+    "approved": { "type": "boolean" }
+  }
+}

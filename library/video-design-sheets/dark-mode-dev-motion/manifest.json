@@ -1,0 +1,21 @@
+{
+  "style": "dark-mode-dev-motion",
+  "sheets": [
+    {
+      "file": "sheet_01.jpg",
+      "kind": "synthetic-blueprint",
+      "sha256": "9ebf9273130a0f0328d527b6476e0ab7d7cb3ff059f2c65d960c861bc028b37c",
+      "label": "Original Cutframe 6-panel Dark-Mode Developer Motion design sheet",
+      "note": "Original cutframe synthetic visual blueprint.",
+      "added_utc": "2026-12-26T12:39:56Z"
+    },
+    {
+      "file": "sheet_02.jpg",
+      "kind": "real-video-study",
+      "sha256": "c4809fef11ac6c5405cc233d6bc1a62599ac3462b3783b835bae521d9b8f0431",
+      "label": "Real uncropped 6-frame YouTube dark-mode developer motion study sheet",
+      "note": "Study reference only \u2014 never copy third-party logos, handles, or artwork.",
+      "added_utc": "2026-12-26T12:39:56Z"
+    }
+  ]
+}

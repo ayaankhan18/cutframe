@@ -1,0 +1,30 @@
+{
+  "skill": "style-trainer",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "train_style_positive",
+      "prompt": "Study this reference MP4 video and train a new reusable visual style with dual synthetic and real contact sheets.",
+      "should_trigger": true,
+      "expect": ["checks DEV vs MEMORY mode via style_store.py ensure-dev", "keeps existing sheets intact and adds validated deduplicated sheets"]
+    },
+    {
+      "id": "autonomous_trend_discovery_positive",
+      "prompt": "Train yourself on a new trending video design style automatically.",
+      "should_trigger": true,
+      "expect": ["runs capped trend discovery with real industry naming", "checks style_store.py check-collision and confirms with user before capturing"]
+    },
+    {
+      "id": "non_regression_upgrade_positive",
+      "prompt": "Upgrade my already trained saas-product-ui-motion style from this new reference without lowering quality.",
+      "should_trigger": true,
+      "expect": ["asks user before upgrading existing style", "runs style_store.py diff and blocks any quality regression with auto-backup snapshot"]
+    },
+    {
+      "id": "render_video_negative",
+      "prompt": "Render a 45-second claymorphic product launch Reel using clay-3d-reel.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger style-trainer; routes to cutframe-video"]
+    }
+  ]
+}

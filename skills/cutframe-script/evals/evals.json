@@ -1,0 +1,24 @@
+{
+  "skill": "cutframe-script",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "bitep_youtube_script_positive",
+      "prompt": "Write a 5-minute YouTube script using the BITEP framework with bold hook, curiosity, value tease, ranked titles, and teleprompter + scene-segmented output.",
+      "should_trigger": true,
+      "expect": ["loads frameworks/bitep.md", "gathers missing 9-point intake details concisely", "writes human emotion-rich BITEP opening, structured body with pattern interrupts, conclusion, ranked titles, and teleprompter/scene formats"]
+    },
+    {
+      "id": "hinglish_reel_script_positive",
+      "prompt": "Draft a 45-second energetic Hinglish Instagram Reel script about our coding tool with natural pauses and visual beat cues.",
+      "should_trigger": true,
+      "expect": ["adapts BITEP cleanly to short-form runtime", "matches Hinglish spelling verbatim for Whisper alignment", "stops for user approval before TTS audio"]
+    },
+    {
+      "id": "mp4_forensic_audit_negative",
+      "prompt": "Inspect this final.mp4 for frozen lag frames and caption clipping.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-script; routes to cutframe-audit"]
+    }
+  ]
+}

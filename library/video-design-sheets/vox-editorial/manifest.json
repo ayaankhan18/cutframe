@@ -1,0 +1,21 @@
+{
+  "style": "vox-editorial",
+  "sheets": [
+    {
+      "file": "sheet_01.jpg",
+      "kind": "real-video-study",
+      "sha256": "3178ff668268a4d3b09c4af44221a9ce30d8d6f79080c4654e6991a32fe1e117",
+      "label": "Imported Vox-Editorial 16-frame reference sheet #1",
+      "note": "Study reference only \u2014 never copy third-party logos, handles, or artwork.",
+      "added_utc": "2026-12-26T06:44:41Z"
+    },
+    {
+      "file": "sheet_02.jpg",
+      "kind": "real-video-study",
+      "sha256": "10e0228b32d7e908dc2a7a2349284e7290cb449072e575b9f4fbd5d2a9ab4b4d",
+      "label": "Imported Vox-Editorial 16-frame reference sheet #2",
+      "note": "Study reference only \u2014 never copy third-party logos, handles, or artwork.",
+      "added_utc": "2026-12-26T06:44:41Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "skill-interact",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "handoff_routing_positive",
+      "prompt": "Coordinate the handoff from cutframe-planner video-brief.json through cutframe-script, cutframe-audio, cutframe-video, and cutframe-audit.",
+      "should_trigger": true,
+      "expect": ["passes structured stage artifacts cleanly", "enforces post-storyboard and post-render audit gates"]
+    },
+    {
+      "id": "direct_domain_negative",
+      "prompt": "Write a 45-second Hinglish Instagram Reel script about our new productivity app.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger skill-interact directly; routes to cutframe-script"]
+    }
+  ]
+}

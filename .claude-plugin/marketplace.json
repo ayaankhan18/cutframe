@@ -1,0 +1,13 @@
+{
+  "name": "cutframe-marketplace",
+  "owner": {
+    "name": "Ayan Khan"
+  },
+  "plugins": [
+    {
+      "name": "cutframe",
+      "source": "./",
+      "description": "Unified dual-engine video studio (7 Tier A + 3 Tier B skills) — shared video design styles, dual sheets, and script frameworks powering both deterministic HyperFrames HTML/CSS/GSAP code videos and generative AI video platforms (Google Flow + extensible), with 4-layer forensic auditing and polish."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "cutframe-ai",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "google_flow_agent_pack_positive",
+      "prompt": "Create the visual design brief, frame-by-frame storyboard, and Google Flow Agent Mode clip cards with keyframe grids for our cinematic brand film.",
+      "should_trigger": true,
+      "expect": ["loads library/video-design-styles/ and hands over reference sheets", "enforces approval gates between 02-design.md, 03-storyboard.md, and 04-google-flow/", "follows platforms/ai/google-flow/PLATFORM.md with strict voice-lock"]
+    },
+    {
+      "id": "hyperframes_html_code_negative",
+      "prompt": "Render a deterministic 9:16 3D claymorphic SaaS Reel in HTML/CSS/GSAP via HyperFrames and FFmpeg.",
+      "should_trigger": false,
+      "expect": ["does NOT trigger cutframe-ai; routes to cutframe-code"]
+    }
+  ]
+}
